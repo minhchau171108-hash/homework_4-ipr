@@ -28,3 +28,4 @@ terraform apply
 terraform destroy
 ```
 
+Файлы состояния (`*.tfstate`) и ключи в репозиторий не добавляются.
